@@ -3,6 +3,7 @@
   "cleanUrls": true,
   "rewrites": [
     { "source": "/", "destination": "/marketing-showcase.html" },
+    { "source": "/download", "destination": "/marketing-showcase.html" },
     { "source": "/app", "destination": "/index.html" }
   ],
   "headers": [

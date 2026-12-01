@@ -810,6 +810,13 @@ a { color: var(--accent-text); text-decoration: none; }
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
         <span data-i18n="navAbout">About App</span>
       </button>
+
+      <div class="sidebar-section-label nav-download-section" style="margin-top:8px;padding-top:12px;border-top:1px solid var(--border-subtle);" data-i18n="mobileAppLabel">Mobile App</div>
+      <a class="nav-item nav-download-section" id="sidebarDownloadApp" href="marketing-showcase.html" title="Visit Sangeet Yantra Showcase & Download Android APK" style="text-decoration:none;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span data-i18n="navDownloadApp">Download App</span>
+        <span class="nav-badge" style="font-size:0.62rem;">APK</span>
+      </a>
     </div>
     <div class="sidebar-footer">
       <div data-i18n="presentedBy">Presented by Shree Ganesh Prasad Neupane</div>
@@ -1564,6 +1571,8 @@ const I18N = {
     navWidgets: "Widgets",
     navSettings: "Settings",
     navAbout: "About App",
+    mobileAppLabel: "Mobile App",
+    navDownloadApp: "Download App",
     presentedBy: "Presented by Shree Ganesh Prasad Neupane",
     addRadio: "Radio",
     addTV: "TV",
@@ -1661,6 +1670,8 @@ const I18N = {
     navWidgets: "विजेटहरू",
     navSettings: "सेटिङ्स",
     navAbout: "एपको बारेमा",
+    mobileAppLabel: "मोबाइल एप",
+    navDownloadApp: "एप डाउनलोड",
     presentedBy: "प्रस्तुतकर्ता: श्री गणेश प्रसाद न्यौपाने",
     addRadio: "रेडियो",
     addTV: "टिभी",
@@ -3790,6 +3801,9 @@ document.querySelectorAll('.js-app-logo').forEach(img => { img.src = APP_LOGO_UR
     } catch {}
   }
   renderWidgets();
+  if (window._AndroidMediaBridge || window._AndroidWidgetBridge) {
+    document.querySelectorAll('.nav-download-section').forEach(el => { el.style.display = 'none'; });
+  }
   if (window._AndroidWidgetBridge && typeof window._AndroidWidgetBridge.consumePendingState === 'function') {
     try {
       const pending = JSON.parse(window._AndroidWidgetBridge.consumePendingState() || '{}');
