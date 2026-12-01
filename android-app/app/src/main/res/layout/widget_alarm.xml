@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w_alarm_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingBottom="6dp">
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/ic_w_alarm" />
+        <TextView
+            android:id="@+id/w_alarm_header"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:text="ALARMS"
+            android:textColor="#94A3B8"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/w_alarm_more"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#60A5FA"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/w_alarm_row_0"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/w_alarm_time_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="06:00" android:textColor="#F1F5F9" android:textSize="15sp" android:textStyle="bold" />
+            <TextView android:id="@+id/w_alarm_label_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:text="Morning News" android:textColor="#94A3B8" android:textSize="11sp" />
+        </LinearLayout>
+        <Button android:id="@+id/w_alarm_toggle_0" android:layout_width="54dp" android:layout_height="28dp" android:background="@drawable/widget_pill_on" android:text="ON" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/w_alarm_row_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp"
+        android:visibility="gone">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/w_alarm_time_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="07:00" android:textColor="#F1F5F9" android:textSize="15sp" android:textStyle="bold" />
+            <TextView android:id="@+id/w_alarm_label_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:text="Alarm" android:textColor="#94A3B8" android:textSize="11sp" />
+        </LinearLayout>
+        <Button android:id="@+id/w_alarm_toggle_1" android:layout_width="54dp" android:layout_height="28dp" android:background="@drawable/widget_pill_off" android:text="OFF" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/w_alarm_row_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp"
+        android:visibility="gone">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/w_alarm_time_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="08:00" android:textColor="#F1F5F9" android:textSize="15sp" android:textStyle="bold" />
+            <TextView android:id="@+id/w_alarm_label_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1" android:text="Alarm" android:textColor="#94A3B8" android:textSize="11sp" />
+        </LinearLayout>
+        <Button android:id="@+id/w_alarm_toggle_2" android:layout_width="54dp" android:layout_height="28dp" android:background="@drawable/widget_pill_off" android:text="OFF" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

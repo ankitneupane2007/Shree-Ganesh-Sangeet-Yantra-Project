@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sangeet Yantra</string>
+    <string name="widget_radio_label">Sangeet Yantra Radio</string>
+    <string name="widget_alarm_label">Sangeet Yantra Alarm</string>
+    <string name="widget_np_label">Sangeet Yantra Now Playing</string>
+    <string name="widget_sc_label">Sangeet Yantra Shortcuts</string>
+</resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w_np_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="14dp">
+
+    <ImageView
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:src="@mipmap/ic_launcher" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="10dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/w_np_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Sangeet Yantra"
+            android:textColor="#F1F5F9"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/w_np_sub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Tap to play radio or music"
+            android:textColor="#94A3B8"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/w_np_prev_btn"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:background="@drawable/widget_btn_subtle"
+        android:contentDescription="Previous"
+        android:padding="7dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_w_prev" />
+
+    <ImageButton
+        android:id="@+id/w_np_play_btn"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="6dp"
+        android:layout_marginEnd="6dp"
+        android:background="@drawable/widget_btn_accent"
+        android:contentDescription="Play or Pause"
+        android:padding="9dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_w_play" />
+
+    <ImageButton
+        android:id="@+id/w_np_next_btn"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:background="@drawable/widget_btn_subtle"
+        android:contentDescription="Next"
+        android:padding="7dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_w_next" />
+</LinearLayout>
