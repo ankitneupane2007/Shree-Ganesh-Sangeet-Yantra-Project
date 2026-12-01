@@ -4,19 +4,19 @@ Modern Nepali Media Player for Web & Android — live Nepali FM radio streaming,
 
 ## Project Structure
 
-- `marketing-showcase.html` — Official showcase & APK download landing page (served at `/` on Vercel via `vercel.json`).
-- `index.html` — Standalone responsive Web App / PWA (served at `/index.html` or `/app`).
+- `index.html` — Standalone responsive Sangeet Yantra Web App / PWA (served at `/` and `/app` on Vercel).
+- `marketing-showcase.html` — Official showcase & APK download section (opened automatically from **Download App (APK)** in the desktop left menu, and served at `/marketing-showcase.html` / `/download` on the same Vercel site — no separate hosting required).
 - `SangeetYantra.apk` — Ready-to-install Android APK (`v1.1.0`, Android 7.0+).
 - `logo.jpg` — Official Sangeet Yantra app icon.
 - `android-app/` — Native Android WebView & AppWidget Gradle project source.
 - `vercel.json`, `robots.txt`, `sitemap.xml`, `.gitignore` — Deployment, SEO, and GitHub configuration.
 
-## Deploy on Vercel
+## Deploy on Vercel (Single Site — No Separate Hosting Needed)
 
-1. Push this repository to GitHub (or import the folder directly in Vercel).
-2. Vercel uses `vercel.json` automatically:
-   - `/` serves `marketing-showcase.html`
-   - `/app` and `/index.html` serve the web application
+1. Push this repository to GitHub (or import the repository in Vercel).
+2. Vercel deploys everything together from one project using `vercel.json`:
+   - `/` and `/app` serve `index.html` (the Sangeet Yantra web app)
+   - Clicking **Download App (APK)** at the bottom of the desktop left menu opens `marketing-showcase.html` (also reachable at `/download` or `/showcase`)
    - `/SangeetYantra.apk` downloads the Android APK with the proper `application/vnd.android.package-archive` MIME type.
 
 ## Features
