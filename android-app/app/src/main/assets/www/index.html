@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark" data-accent="blue">
+<html lang="en" data-theme="light" data-accent="blue">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
@@ -10,7 +10,7 @@
 <meta property="og:title" content="Shree Ganesh Sangeet Yantra — Sangeet Yantra Web & Android App">
 <meta property="og:description" content="Stream 50+ Nepali FM radio stations, live TV, device music & videos, radio alarms, sleep timer, and YouTube playlists.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0d1321">
+<meta name="theme-color" content="#f8fafc">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="mobile-web-app-capable" content="yes">
@@ -1151,7 +1151,8 @@ a { color: var(--accent-text); text-decoration: none; }
               <h4 data-i18n="themeMode">Theme Mode</h4>
               <div class="seg-group">
                 <button class="seg-btn" data-theme-choice="light" onclick="setTheme('light')" data-i18n="themeLight">Light</button>
-                <button class="seg-btn active" data-theme-choice="dark" onclick="setTheme('dark')" data-i18n="themeDark">Dark</button>
+                <button class="seg-btn active" data-theme-choice="light" onclick="setTheme('light')" data-i18n="themeLight">Light</button>
+                <button class="seg-btn" data-theme-choice="dark" onclick="setTheme('dark')" data-i18n="themeDark">Dark</button>
                 <button class="seg-btn" data-theme-choice="auto" onclick="setTheme('auto')" data-i18n="themeAuto">Auto</button>
               </div>
             </div>
@@ -1865,7 +1866,7 @@ const BADGE_COLORS = ['#e11d48','#2563eb','#f59e0b','#10b981','#8b5cf6','#0d9488
 // 3. APP STATE & PERSISTENCE (localStorage + IndexedDB)
 // =========================================================================
 let state = {
-  theme: localStorage.getItem('sy_theme') || 'dark',
+  theme: localStorage.getItem('sy_theme') || 'light',
   accent: localStorage.getItem('sy_accent') || 'blue',
   lang: localStorage.getItem('sy_lang') || 'en',
   calendarMode: localStorage.getItem('sy_cal') || 'en' === (localStorage.getItem('sy_lang') || 'en') ? 'ad' : 'bs',
